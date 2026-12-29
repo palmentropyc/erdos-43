@@ -1,0 +1,7 @@
+[PASS] Certified constants: x0 in (4.4934094570, 4.4934094580), gamma0 in (0.4344672563, 0.4344672565), alpha0 in (0.07815575211, 0.07815575217), N=22 bound > 2.047015 > 2
+[PASS] Theorem 1: exact sliding-window and closed-form bounds verified.
+[PASS] Theorem 2: verified 54 Bose-Chowla modular splits and 40 Singer interval partitions.
+[PASS] Theorem 3: Lemma 3.1 verified for m=1..300; 1399 witnesses verified (N<=60); 75 exhaustive matches (N<=12).
+[PASS] Theorems 4 & 5: Dirichlet bound verified (N=2..500); exact 2-partitions for N<=21 are [1, 2, 3, 4, 5, 7, 8, 10, 12].
+[PASS] Controls: 3 positive controls passed; 7 negative controls rejected for the exact expected reasons.
+ALL PRIMARY VERIFICATIONS PASSED in 0.26s.

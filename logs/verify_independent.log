@@ -1,0 +1,7 @@
+[PASS] Independent Decimal(60) certification: x0=4.493409457909, gamma0=0.434467256422, alpha0=0.078155752140, cutoff_22=2.04701533
+[PASS] Independent Theorem 5 (gap-sequence + bitmask complement): exact 2-partitions for N<=21 are [1, 2, 3, 4, 5, 7, 8, 10, 12].
+[PASS] Independent Bitmask DP (N<=10): 44 (N,k) pairs match Thms 1 & 4; 35 pairs match Thm 3 exactly.
+[PASS] Independent Companion-Matrix Theorem 2: verified 18 Bose-Chowla and 12 Singer splits.
+[PASS] Literal sliding-window & complex-exponential identities verified on 9 random greedy families.
+[PASS] Independent controls: 2 positive controls passed; 5 negative controls rejected as expected.
+ALL INDEPENDENT VERIFICATIONS PASSED in 0.06s.
